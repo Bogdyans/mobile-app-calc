@@ -1,0 +1,49 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:paddingTop="160dp"
+    >
+
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="40dp">
+        <EditText android:id="@+id/num1" android:layout_width="0dp" android:layout_weight="1"
+            android:hint="Числитель 1" android:layout_height="48dp" android:inputType="numberSigned" />
+        <EditText android:id="@+id/num2" android:layout_width="0dp" android:layout_weight="1"
+            android:hint="Числитель 2" android:layout_height="48dp" android:inputType="numberSigned" />
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp">
+        <EditText android:id="@+id/den1" android:layout_width="0dp" android:layout_weight="1"
+            android:hint="Знаменатель 1" android:inputType="numberSigned"
+            android:layout_height="48dp"/>
+        <EditText android:id="@+id/den2" android:layout_width="0dp" android:layout_weight="1"
+            android:hint="Знаменатель 2" android:layout_height="48dp" android:inputType="numberSigned" />
+    </LinearLayout>
+
+    <GridLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:columnCount="4" android:layout_marginTop="16dp">
+        <Button android:id="@+id/btnPlus" android:text="+" />
+        <Button android:id="@+id/btnMinus" android:text="-" />
+        <Button android:id="@+id/btnMult" android:text="*" />
+        <Button android:id="@+id/btnDiv" android:text="/" />
+    </GridLayout>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Результат (целая | числ | знам):" android:layout_marginTop="20dp"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:id="@+id/resWhole" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="24sp" android:padding="8dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="|" android:textSize="24sp" android:padding="8dp"/>
+        <TextView android:id="@+id/resNum" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="24sp" android:padding="8dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="|" android:textSize="24sp" android:padding="8dp"/>
+        <TextView android:id="@+id/resDen" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="24sp" android:padding="8dp"/>
+    </LinearLayout>
+
+    <Button android:id="@+id/btnDecimal" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="В десятичную (2 знака)" android:layout_marginTop="16dp"/>
+    <TextView android:id="@+id/resDecimal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="18sp" />
+
+</LinearLayout>
